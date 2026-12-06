@@ -1,0 +1,36 @@
+# Run outputs: model checkpoints, generated data, raw logs, debug runs.
+# The plots and tables shown in the README live in results/ and are committed.
+outputs/
+
+# Helpers for syncing to and running on GPU server.
+scripts/
+
+# Personal study notes
+/SUMMARY.md
+
+# Unit tests
+tests/
+pytest.ini
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environments and secrets
+.venv/
+venv/
+.env
+
+# Experiment trackers and stray logs
+wandb/
+*.log
+nohup.out
+
+# Editors / OS
+.vscode/
+.idea/
+.claude/
+.DS_Store
